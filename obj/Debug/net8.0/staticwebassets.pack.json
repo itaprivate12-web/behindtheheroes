@@ -1,0 +1,169 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/obj/Debug/net8.0/scopedcss/projectbundle/Project.bundle.scp.css",
+      "PackagePath": "staticwebassets/Project.bundle.scp.css"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/app.css",
+      "PackagePath": "staticwebassets/app.css"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/bootstrap/bootstrap.min.css",
+      "PackagePath": "staticwebassets/bootstrap/bootstrap.min.css"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/bootstrap/bootstrap.min.css.map",
+      "PackagePath": "staticwebassets/bootstrap/bootstrap.min.css.map"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/favicon.png",
+      "PackagePath": "staticwebassets/favicon.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Alon.png",
+      "PackagePath": "staticwebassets/images/Alon.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Amir.png",
+      "PackagePath": "staticwebassets/images/Amir.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Amiti.png",
+      "PackagePath": "staticwebassets/images/Amiti.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Betzalel.png",
+      "PackagePath": "staticwebassets/images/Betzalel.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Cedrick.png",
+      "PackagePath": "staticwebassets/images/Cedrick.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Daniel.png",
+      "PackagePath": "staticwebassets/images/Daniel.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/David.png",
+      "PackagePath": "staticwebassets/images/David.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Elay.png",
+      "PackagePath": "staticwebassets/images/Elay.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/ElayE.png",
+      "PackagePath": "staticwebassets/images/ElayE.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Eliran.png",
+      "PackagePath": "staticwebassets/images/Eliran.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Gideon.png",
+      "PackagePath": "staticwebassets/images/Gideon.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Gilad.png",
+      "PackagePath": "staticwebassets/images/Gilad.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Hen.png",
+      "PackagePath": "staticwebassets/images/Hen.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Ido.png",
+      "PackagePath": "staticwebassets/images/Ido.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Itay.png",
+      "PackagePath": "staticwebassets/images/Itay.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/ItayF.png",
+      "PackagePath": "staticwebassets/images/ItayF.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Kon.png",
+      "PackagePath": "staticwebassets/images/Kon.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Libi.png",
+      "PackagePath": "staticwebassets/images/Libi.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Logo.png",
+      "PackagePath": "staticwebassets/images/Logo.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Michael.png",
+      "PackagePath": "staticwebassets/images/Michael.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/MichaelB.png",
+      "PackagePath": "staticwebassets/images/MichaelB.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Natanel.jpeg",
+      "PackagePath": "staticwebassets/images/Natanel.jpeg"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Ofer.png",
+      "PackagePath": "staticwebassets/images/Ofer.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Roee.png",
+      "PackagePath": "staticwebassets/images/Roee.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/RoeeB.png",
+      "PackagePath": "staticwebassets/images/RoeeB.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/RoeeY.png",
+      "PackagePath": "staticwebassets/images/RoeeY.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Rom.png",
+      "PackagePath": "staticwebassets/images/Rom.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Sahar.png",
+      "PackagePath": "staticwebassets/images/Sahar.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Saudi.png",
+      "PackagePath": "staticwebassets/images/Saudi.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Tomer2.jpeg",
+      "PackagePath": "staticwebassets/images/Tomer2.jpeg"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Yon.png",
+      "PackagePath": "staticwebassets/images/Yon.png"
+    },
+    {
+      "Id": "/Users/itamar/Desktop/HTML/Tevel_Web/Project/Project/wwwroot/images/Yosef.png",
+      "PackagePath": "staticwebassets/images/Yosef.png"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.Project.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.Project.props",
+      "PackagePath": "build\\Project.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.Project.props",
+      "PackagePath": "buildMultiTargeting\\Project.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.Project.props",
+      "PackagePath": "buildTransitive\\Project.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

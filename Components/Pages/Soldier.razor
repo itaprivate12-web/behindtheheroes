@@ -1,0 +1,201 @@
+@page "/soldier/{Id:int}"
+@using Project.Data
+@inject UserService UserService
+@inject NavigationManager Nav
+
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Playpen+Sans+Hebrew:wght@300;400;600&display=swap"
+          rel="stylesheet">
+</head>
+
+<div class="topbar">
+
+    <div class="back-btn" @onclick="GoHome">
+        <span>&#8592;</span>
+    </div>
+
+    <div class="topbar-center" @onclick="GoHome">
+        <div class="img">
+            <img src="images/Logo.png" />
+        </div>
+        <div class="name">
+            <h2>מאחורי הגיבורים</h2>
+        </div>
+    </div>
+
+</div>
+
+<div class="page">
+
+    <div class="soldier">
+
+        <img src="images/@soldier[0].ImageUrl" class="soldier-img" />
+
+        <h2 class="soldier-name">
+            @soldier[0].Name
+            (<span class="years"> @soldier[0].Years </span>)
+        </h2>
+
+        <p> </p>
+
+        <p class="quote" dir="auto">
+            "@soldier[0].Quotes"
+        </p>
+
+    </div>
+
+    <div class="soldier-story">
+        <p>@soldier[0].Story</p>
+    </div>
+
+</div>
+
+@code {
+    [Parameter]
+    public int Id { get; set; }
+    List<Project.Data.Soldier> soldier = new();
+
+    protected override void OnInitialized()
+    {
+        soldier = UserService.GetSoldierById(Id);
+    }
+
+    void GoHome() { Nav.NavigateTo("/"); }
+}
+
+<style>
+    body {
+        background-color: #FEFCF0;
+    }
+
+    .years {
+        direction: ltr;
+        unicode-bidi: bidi-override;
+        display: inline-block;
+    }
+
+    .topbar {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+
+        padding: 8px 20px;
+        background-color: rgb(46, 183, 229);
+    }
+
+    .topbar-center {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        cursor: pointer;
+    }
+
+    .back-btn {
+        position: absolute;
+        left: 16px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        width: 36px;
+        height: 36px;
+
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.2);
+
+        cursor: pointer;
+        transition: background 0.2s ease;
+
+        font-size: 20px;
+        color: white;
+    }
+
+    .back-btn:hover {
+        background: rgba(255, 255, 255, 0.35);
+    }
+
+    .img img {
+        height: 45px;
+        width: auto;
+        object-fit: contain;
+    }
+
+    .img {
+        display: flex;
+        align-items: center;
+    }
+
+    .name {
+        cursor: pointer;
+        color: white;
+        font-family: 'Heebo', sans-serif;
+    }
+
+    .name h2 {
+        margin: 0;
+    }
+
+    .page {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 20px;
+        direction: rtl;
+        font-family: 'Heebo', sans-serif;
+    }
+
+    .soldier {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+
+        max-width: 600px;
+        width: 100%;
+    }
+
+    .soldier-img {
+        width: 220px;
+        height: 220px;
+
+        object-fit: cover;
+        border-radius: 14px;
+
+        margin-bottom: 16px;
+
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    .soldier-name {
+        margin: 0;
+        font-size: 22px;
+        color: #1f2d3d;
+    }
+
+    .quote {
+        font-family: 'Playpen Sans Hebrew', cursive;
+        color: #6bb6ff;
+        font-size: 18px;
+    }
+
+    .soldier-story {
+        margin-top: 30px;
+
+        max-width: 800px;
+        width: 100%;
+
+        background: white;
+        padding: 24px;
+
+        border-radius: 14px;
+
+        line-height: 1.9;
+        font-size: 16px;
+        color: #2c3e50;
+
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    }
+</style>

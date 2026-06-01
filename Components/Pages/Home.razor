@@ -1,0 +1,287 @@
+﻿@page "/"
+@using Project.Data
+@inject UserService UserService
+@inject NavigationManager Nav
+
+<PageTitle>Home</PageTitle>
+
+<div class="topbar">
+    <div class="img">
+        <img src="images/Logo.png" />
+    </div>
+    <div class="name">
+        <h2>מאחורי הגיבורים</h2>
+    </div>
+</div>
+
+<div class="info-block">
+    <p>
+        אנחנו חניכי תבל ארגון בן של StandWithUs, ארגון בין לאומי עם מפלגתי למנהיגות ודיפלומטיה ציבורית.
+        המיזם שלנו הינו מיזם הנצחה חינוכי על חללי מלחמת חרבות ברזל שחיו בתל אביב. במסגרת המיזם, נקים איזורי הנצחה
+        בתוך בתי ספר תיכונים בתל אביב, איזורי הזיכרון יכללו לוח מתכת עם דיוקן מצויר של החלל, ציטוט המזוהה עם החלל,
+        וברקוד שמוביל לסיפור החיים של החלל באתר של המיזם.
+        בנוסף לכך המיזם יעביר מערך לכיתות
+        בתי הספר שעליהם יהיו את המתכות של כל חלל באמצאות מועצת התלמידים או כיתות המצוינות מכל בית הספר.
+        במהלך המערך יסופר על כל חלל אשר שייך לאותו בית הספר
+        ויוצג סרטון של משפחות וחברי החללים.
+        מטרת המיזם היא הנצחת החללים והמשכת סיפור החללים קדימה לדור הצעיר.
+    </p>
+</div>
+
+<div class="search">
+    <div class="search-box">
+
+        <input value="@search" @oninput="AutoSearch" placeholder="חיפוש שמות חללים" type="text" />
+
+        @if (result != null && result.Count > 0)
+        {
+            <div class="search-dropdown">
+
+                @foreach (var item in result)
+                {
+                    <div class="search-item" @onclick="(() => GoToSoldier(item.Id))">
+                        <img src="images/@item.ImageUrl" />
+                        <p>@item.Name</p>
+                    </div>
+                }
+
+            </div>
+        }
+
+    </div>
+</div>
+
+<div class="soldiers-containter">
+    <div class="soldier-card">
+
+        @foreach (var item in soldiers)
+        {
+            <div class="soldier-item" @onclick="(() => GoToSoldier(item.Id))">
+
+                <img src="images/@item.ImageUrl" />
+                <p>@item.Name ז״ל</p>
+
+            </div>
+        }
+
+    </div>
+</div>
+
+@code {
+    private string search = "";
+    private List<Search> result = new();
+    private List<Project.Data.Soldier> soldiers = new();
+
+    protected override void OnInitialized()
+    {
+        soldiers = UserService.GetAllSoldiers();
+    }
+
+    private void AutoSearch(ChangeEventArgs e)
+    {
+        search = e.Value?.ToString() ?? "";
+
+        if (string.IsNullOrWhiteSpace(search))
+        {
+            result = new();
+            return;
+        }
+
+        result = UserService.Search(search) ?? new();
+    }
+
+    void GoToSoldier(int id)
+    {
+        Nav.NavigateTo($"/soldier/{id}");
+    }
+}
+
+<style>
+    body {
+        background-color: #fefcf0;
+    }
+
+    .topbar {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 8px 20px;
+        background-color: rgb(46, 183, 229);
+    }
+
+    .img img {
+        height: 45px;
+        width: auto;
+        object-fit: contain;
+    }
+
+    .img {
+        display: flex;
+        align-items: center;
+    }
+
+    .name {
+        color: white;
+        font-family: 'Heebo', sans-serif;
+    }
+
+    .name h2 {
+        margin: 0;
+    }
+
+    .info-block {
+        max-width: 850px;
+        margin: 40px auto 0 auto;
+        padding: 24px 28px;
+        direction: rtl;
+        text-align: right;
+        font-family: 'Heebo', sans-serif;
+        font-size: 15px;
+        line-height: 1.9;
+        color: #1f3a4f;
+
+        background-color: #e8f6fb;
+        border-radius: 16px;
+        border: 1px solid #b3dff0;
+    }
+
+    .info-block p {
+        margin: 0;
+    }
+
+    .soldiers-containter {
+        display: flex;
+        justify-content: center;
+        margin-top: 60px;
+    }
+
+    .soldier-card {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+        gap: 18px;
+        width: 100%;
+        max-width: 900px;
+    }
+
+    .soldier-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        cursor: pointer;
+        transition: all 0.2s ease;
+        padding: 10px;
+    }
+
+    .soldier-item:hover {
+        transform: translateY(-6px) scale(1.02);
+    }
+
+    .soldier-item img {
+        width: 140px;
+        height: 140px;
+        object-fit: cover;
+        border-radius: 12px;
+        transition: all 0.2s ease;
+    }
+
+    .soldier-item:hover img {
+        transform: scale(1.03);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    .soldier-item p {
+        margin-top: 10px;
+        font-size: 14px;
+        font-weight: 600;
+        color: #1f2d3d;
+        text-align: center;
+    }
+
+    .search {
+        display: flex;
+        justify-content: center;
+        margin-top: 60px;
+        direction: rtl;
+    }
+
+    .search-box {
+        position: relative;
+        width: 100%;
+        max-width: 520px;
+    }
+
+    .search-box input {
+        width: 100%;
+        padding: 14px 18px;
+        font-size: 16px;
+        font-family: 'Heebo', sans-serif;
+        border-radius: 14px;
+        border: 1px solid rgba(0, 0, 0, 0.15);
+        outline: none;
+        background: #ffffff;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+        transition: all 0.2s ease;
+    }
+
+    .search-box input:focus {
+        border-color: #4da3ff;
+        box-shadow: 0 8px 22px rgba(77, 163, 255, 0.25);
+        transform: translateY(-1px);
+    }
+
+    .search-dropdown {
+        position: absolute;
+        top: calc(100% + 8px);
+        left: 0;
+        width: 100%;
+        background: rgba(255, 255, 255, 0.98);
+        border-radius: 14px;
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.15);
+        border: 1px solid rgba(0, 0, 0, 0.06);
+        overflow: hidden;
+        z-index: 1000;
+        animation: fadeIn 0.15s ease;
+    }
+
+    .search-item {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 12px 14px;
+        cursor: pointer;
+        transition: all 0.2s ease;
+    }
+
+    .search-item:hover {
+        background: #f4f8ff;
+        transform: translateX(-3px);
+    }
+
+    .search-item img {
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 2px solid rgba(77, 163, 255, 0.25);
+    }
+
+    .search-item p {
+        margin: 0;
+        font-size: 15px;
+        font-weight: 600;
+        color: #1f2d3d;
+    }
+
+    @@keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(-6px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
